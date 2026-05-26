@@ -1,3 +1,7 @@
+# Use Case Diagram
+
+![alt text](<images/Untitled Diagram.drawio.png>)
+
 # Class Diagram
 
 ```mermaid
@@ -44,3 +48,11 @@ classDiagram
     AIEngine "+1" --> "+1" DatabaseManager : executes SQL
     DatabaseManager "+1..*" --> "+1..*" Visualization : provides data
 ```
+
+# Activity Diagram
+
+![alt text](<images/activity diagram.drawio.png>)
+
+# Component Diagram
+
+![alt text](<images/component diagram.png>)
