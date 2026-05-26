@@ -56,3 +56,7 @@ classDiagram
 # Component Diagram
 
 ![alt text](<images/component diagram.png>)
+
+# Deployment Diagram
+
+![alt text](<images/deployment diagram.png>)
